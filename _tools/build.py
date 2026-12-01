@@ -128,6 +128,7 @@ PAGE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.png">
 <title>{title}</title>
 <meta name="description" content="{description}">
 <link rel="stylesheet" href="/assets/style.css">
@@ -169,6 +170,7 @@ def policy_page(lang: str) -> str:
     )
     body = f"""<nav class="langs">{langs}</nav>
 <header class="app">
+<img src="/ohmyhabits/icon.png" width="64" height="64" alt="">
 <div>
 <h1>{escape(p["title"])}</h1>
 <p class="muted">{escape(p["effective"])} {escape(EFFECTIVE[lang])}</p>
@@ -194,6 +196,7 @@ def home_page() -> str:
 <p class="muted">Small, calm apps by Wiktor Boniecki.</p>
 </header>
 <section class="card">
+<img src="/ohmyhabits/icon.png" width="64" height="64" alt="">
 <div>
 <h2>OhMyHabits</h2>
 <p>A gentle goal tracker: habits to start and habits to quit, with no shame for breaks.</p>
