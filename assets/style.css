@@ -1,0 +1,118 @@
+/* Colours from the OhMyHabits light and dark themes. */
+:root {
+  --bg: #f6f1eb;
+  --surface: #fffcf8;
+  --line: #e2d9cf;
+  --ink: #3d3530;
+  --ink2: #6b6058;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #262220;
+    --surface: #302b28;
+    --line: #443d39;
+    --ink: #e4dbd0;
+    --ink2: #b5aa9e;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+h1 {
+  font-size: 1.6rem;
+  line-height: 1.25;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin: 0 0 4px;
+}
+
+p {
+  margin: 0 0 8px;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+.muted {
+  color: var(--ink2);
+}
+
+.langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+.langs a {
+  color: var(--ink2);
+  text-decoration: none;
+}
+
+.langs a[aria-current] {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.app,
+.card {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.app {
+  margin-bottom: 24px;
+}
+
+.app img,
+.card img {
+  border-radius: 16px;
+  flex: none;
+}
+
+section {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+}
+
+section p:last-child {
+  margin-bottom: 0;
+}
+
+.dev {
+  margin-bottom: 24px;
+}
+
+footer {
+  margin-top: 32px;
+  color: var(--ink2);
+  font-size: 0.95rem;
+}
