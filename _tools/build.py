@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the static pages of wboniecki.dev from the texts below.
+"""Builds the static pages of android.wboniecki.dev from the texts below.
 
 Run from the repo root:  python3 _tools/build.py
 Folders starting with "_" are not published by GitHub Pages (Jekyll), so this file stays private
@@ -10,7 +10,8 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://wboniecki.dev"
+HOST = "android.wboniecki.dev"
+SITE = f"https://{HOST}"
 DEV = {
     "name": "WIKTOR BONIECKI",
     "street": "ul. Marsz. Józefa Piłsudskiego 91-1",
@@ -177,7 +178,7 @@ def policy_page(lang: str) -> str:
 </div>
 </header>
 {chr(10).join(sections)}
-<footer><a href="/">wboniecki.dev</a></footer>"""
+<footer><a href="/">{HOST}</a></footer>"""
     alternates = "\n".join(
         f'<link rel="alternate" hreflang="{l}" href="{SITE}{policy_path(l)}">' for l in ORDER
     ) + f'\n<link rel="alternate" hreflang="x-default" href="{SITE}{policy_path("en")}">'
@@ -191,8 +192,8 @@ def policy_page(lang: str) -> str:
 
 
 def home_page() -> str:
-    body = """<header class="dev">
-<h1>wboniecki.dev</h1>
+    body = f"""<header class="dev">
+<h1>{HOST}</h1>
 <p class="muted">Small, calm apps by Wiktor Boniecki.</p>
 </header>
 <section class="card">
@@ -206,7 +207,7 @@ def home_page() -> str:
 <footer><a href="mailto:google@wboniecki.dev">google@wboniecki.dev</a></footer>"""
     return PAGE.format(
         lang="en",
-        title="wboniecki.dev",
+        title=HOST,
         description="Apps by Wiktor Boniecki.",
         alternates="",
         body=body,
