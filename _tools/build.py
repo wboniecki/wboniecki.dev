@@ -19,18 +19,18 @@ DEV = {
     "email": "google@wboniecki.dev",
 }
 EFFECTIVE = {
-    "en": "1 December 2026",
-    "pl": "1 grudnia 2026",
-    "de": "1. Dezember 2026",
-    "es": "1 de diciembre de 2026",
-    "fr": "1er décembre 2026",
+    "en": "3 December 2026",
+    "pl": "3 grudnia 2026",
+    "de": "3. Dezember 2026",
+    "es": "3 de diciembre de 2026",
+    "fr": "3 décembre 2026",
 }
 COUNTRY = {"en": "Poland", "pl": "Polska", "de": "Polen", "es": "Polonia", "fr": "Pologne"}
 LANG_NAMES = {"en": "English", "pl": "Polski", "de": "Deutsch", "es": "Español", "fr": "Français"}
 ORDER = ["en", "pl", "de", "es", "fr"]
 
-# OhMyHabits privacy policy, version 2 (ads banner, 16+): publish together with the first build
-# with ads and set EFFECTIVE to that date. Polish is the source (ohmyhabits repo, docs/polityka-prywatnosci.md).
+# OhMyHabits privacy policy, version 2 (ads banner, 16+, US), effective 3 December 2026 with the
+# first build with ads (versionCode 2). Polish is the source (ohmyhabits repo, docs/polityka-prywatnosci.md).
 # Each section: (heading, paragraph). {contact} and {email} are filled in below.
 POLICY = {
     "pl": {
